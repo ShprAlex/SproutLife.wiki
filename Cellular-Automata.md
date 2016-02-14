@@ -1,0 +1,1 @@
+The [The History of Cellular Automata](https://en.wikipedia.org/wiki/Cellular_automaton#History) is that they were introduced by John von Neumann who design the self-replicating [Von Neumann universal constructor](https://en.wikipedia.org/wiki/Von_Neumann_universal_constructor) in the 1940s, without the use of a computer.
