@@ -4,6 +4,4 @@
 
 [Board](Board)
 
-[board](board)
-
 [Cell](Cell)
