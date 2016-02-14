@@ -1,1 +1,0 @@
-Alphabetical sorting of wiki pages in sidebar test
