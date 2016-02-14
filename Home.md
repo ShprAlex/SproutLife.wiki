@@ -1,5 +1,26 @@
 Sprout Life adds reproduction, mutation, and evolution to Conway’s Game of Life. It creates self-replicating cellular automata which are resilient to mutation and which undergo natural selection and growth to greater complexity. This opens up a new world of possibility for modelling the evolution of complex life.
 
+### Background
+
+* [Cellular Automata](Cellular Automata)
+* [Conway's Game of Life](GOL)
+* [Evolutionary Algorithms](Evolutionary Algorithms)
+* Sprout Life was created by [Alex Shapiro](Alex Shapiro)
+
+### How it works.
+
+* [Sprout Life](Sprout Life) - A high level description of Sprout Life and how it builds on Conway's Came of Life.
+
+### Implementation + Installation
+
+* [Implementation](Implementation) - Implementation details for the current Java version of Sprout Life
+* [Installation](Installation) - How to install and Run Sprout Life.
+
+### Collaboration
+
+* [Get involved](Get involved) - How you can help
+* [Roadmap](Roadmap) - Plans and ideas for future features
+
 ### Adding Organisms to Conway's Game of Life
 
 Sprout Life builds on the rules of [Conway's Game of Life](GOL) (GOL). Just like in GOL we start with [Cells](Cell) on a [Board](Board). In Sprout Life, each cell belongs to a single [Organism](Organism). When all of a cell's neighbors are from the same organism we follow the [B3/S23](B3S23) rule of GOL for when a cell lives, dies, or is born. When adjacent cells from different organisms meet we get [Collisions](Collision).
