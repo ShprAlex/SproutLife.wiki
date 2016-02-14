@@ -31,3 +31,7 @@ What can we learn from the Sprout Life simulation? Observations about emergent b
 
 * [Get involved](Get involved) - How you can help
 * [Roadmap](Roadmap) - Plans and ideas for future features
+
+.
+
+![Sprout Life](https://github.com/ShprAlex/SproutLife/blob/master/readme/SproutLife%202016-01-28f.gif)
