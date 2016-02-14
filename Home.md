@@ -1,10 +1,8 @@
 Welcome to the Sprout Life Wiki! 
 
-### Sprout Life
+### Sprout Life and how it works.
 
-Sprout Life adds reproduction, mutation, and evolution to Conway’s Game of Life. It creates self-replicating cellular automata which are resilient to mutation and which undergo natural selection and growth to greater complexity. This opens up a new world of possibility for modelling the evolution of complex life.
-
-* [Sprout Life](Sprout Life) - A high level description of Sprout Life and how it builds on Conway's Came of Life.
+* [Sprout Life](Sprout Life) adds reproduction, mutation, and evolution to Conway’s Game of Life. Please see this high level specification about [How Sprout Life Works](Sprout Life)
 * Sprout Life was created by [Alex Shapiro](Alex Shapiro)
 
 ### Background
