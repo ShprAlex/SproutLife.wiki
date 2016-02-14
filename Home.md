@@ -8,7 +8,7 @@ Sprout Life builds on the rules of [Conway's Game of Life](GOL) (GOL). Just like
 
 ![Seed Sprout Illustration](https://github.com/ShprAlex/SproutLife/blob/master/readme/SeedSproutIllustration.png)
 
-Conway designed the [B3/S23](B3S23) rule for GOL so that there wouldn't be explosive growth. He originally conjectured that no pattern can grow indefinitely. The conjecture was disproved by Bill Gosper, who created a pattern called the Gosper glider gun. The balance at the edge of growth is what makes GOL special, and it's what allows such complex machinery to be created in the game.
+Conway designed the [B3/S23](B3S23) rule for GOL so that there wouldn't be explosive growth. He originally conjectured that no pattern can grow indefinitely. The conjecture was disproved by Bill Gosper, who created a pattern called the Gosper glider gun. The balance at the edge of growth is what makes GOL special, and it's what allows such complex machinery to be created at a cellular level.
 
 [Seeds](Seed) that [Sprout](Sprout) allow us to add a bit more growth to support reproduction. We know that certain patterns like the [R-Pentomino](R-Pentomino) create a lot of initial growth. After a while though, the growth stops and we are left with stable patterns like [2x2 blocks](2x2 block).
 
