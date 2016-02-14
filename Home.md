@@ -4,7 +4,7 @@ This is a collection of resources to help you learn about the Sprout Life projec
 
 ### Sprout Life Overview
 
-* [Sprout Life Overview](Sprout Life Overview) - a high level description of what Sprout Life is and how it works.
+* [Sprout Life Overview](Sprout Life) - a high level description of what Sprout Life is and how it works.
 * Sprout Life was created by [Alex Shapiro](Alex Shapiro)
 
 ### Background
