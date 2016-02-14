@@ -9,7 +9,7 @@ Sprout Life adds reproduction, mutation, and evolution to Conway’s Game of Lif
 
 ### How it works.
 
-* [Sprout Life](Sprout Life) - A high level description of Sprout Life and how it builds on Conway's Came of Life.
+* [How it works](Sprout Life) - A high level description of Sprout Life and how it builds on Conway's Came of Life.
 
 ### Implementation + Installation
 
