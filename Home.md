@@ -10,7 +10,7 @@ Sprout Life builds on the rules of [Conway's Game of Life](GOL) (GOL). Just like
 
 Conway designed the [B3/S23](B3S23) rule for GOL so that there wouldn't be explosive growth. He originally conjectured that no pattern can grow indefinitely. The conjecture was disproved by Bill Gosper, who created a pattern called the Gosper glider gun. The balance at the edge of growth is what makes GOL special, and it's what allows such complex machinery to be created in the game.
 
-[Seeds](Seed) that [Sprout](Sprout) allow us to add a bit more growth to support reproduction. We know that certain patterns like the [R-Pentomino](R-Pentomino) create a lot of growth. After a while though, the growth stops and we are left with stable patterns like [2x2 blocks](2x2 block).
+[Seeds](Seed) that [Sprout](Sprout) allow us to add a bit more growth to support reproduction. We know that certain patterns like the [R-Pentomino](R-Pentomino) create a lot of initial growth. After a while though, the growth stops and we are left with stable patterns like [2x2 blocks](2x2 block).
 
 The insight that led to Sprout Life was that we can replace 2x2 blocks [Seeds](Seed) with R-Pontomino [Sprouts](Sprout), and more importantly, that we treat the sprout as the start of a new of a new child [Organism](Organism). We thus have the beginnings of asexual [Reproduction](Reporoduction).  
 
