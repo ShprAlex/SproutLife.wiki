@@ -2,6 +2,6 @@
 
 ## Implementation
 
-[board](board)
+[Board](Board)
 
-[cell](cell)
+[Cell](Cell)
