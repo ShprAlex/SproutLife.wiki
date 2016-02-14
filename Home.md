@@ -1,8 +1,10 @@
 Welcome to the Sprout Life Wiki! 
 
-### Sprout Life Overview.
+This is a collection of resources to help you learn about the Sprout Life project, run the Sprout Life application, and contribute!
 
-* [Sprout Life Overview](Sprout Life Overview) - Sprout Life adds reproduction, mutation, and evolution to Conway’s Game of Life. 
+### Sprout Life Overview
+
+* [Sprout Life Overview](Sprout Life Overview) - a high level description of what Sprout Life is and how it works.
 * Sprout Life was created by [Alex Shapiro](Alex Shapiro)
 
 ### Background
@@ -15,6 +17,15 @@ Welcome to the Sprout Life Wiki!
 
 * [Implementation](Implementation) - Implementation details for the current Java version of Sprout Life
 * [Installation](Installation) - How to install and Run Sprout Life.
+
+### Sprout Life Analysis
+What can we learn from the Sprout Life simulation. These are observations about the emergent behavior and potential topics for further research.
+
+* [Self Limiting Lifespan](lifespan)
+* [Tyranny of 3rd Children](Tyranny of 3rd Children)
+* [Rock Paper Scissors, Small Bigger Biggest](Rock Paper Scissors)
+* [Emergent Behavior](Emergent Behavior)
+* [Further Research](Further Research)
 
 ### Collaboration
 
