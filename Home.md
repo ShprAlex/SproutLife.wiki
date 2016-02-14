@@ -1,8 +1,8 @@
 Welcome to the Sprout Life Wiki! 
 
-### Sprout Life and how it works.
+### Sprout Life Overview.
 
-* [Sprout Life](Sprout Life) adds reproduction, mutation, and evolution to Conway’s Game of Life. Please see this high level specification about [How Sprout Life Works](Sprout Life)
+* [Sprout Life Overview](Sprout Life Overview) - Sprout Life adds reproduction, mutation, and evolution to Conway’s Game of Life. 
 * Sprout Life was created by [Alex Shapiro](Alex Shapiro)
 
 ### Background
