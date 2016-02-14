@@ -19,7 +19,7 @@ This is a collection of resources to help you learn about the Sprout Life projec
 * [Installation](Installation) - How to install and Run Sprout Life.
 
 ### Sprout Life Analysis
-What can we learn from the Sprout Life simulation. These are observations about the emergent behavior and potential topics for further research.
+What can we learn from the Sprout Life simulation?
 
 * [Self Limiting Lifespan](lifespan)
 * [Tyranny of 3rd Children](Tyranny of 3rd Children)
