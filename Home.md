@@ -23,7 +23,7 @@ What can we learn from the Sprout Life simulation? Observations about emergent b
 
 * [Self Limiting Lifespan](lifespan)
 * [Tyranny of 3rd Children](Tyranny of 3rd Children)
-* [Rock Paper Scissors, Small Bigger Biggest](Rock Paper Scissors)
+* [Small Bigger Biggest](Small Bigger Biggest)
 * [Emergent Behavior](Emergent Behavior)
 * [Further Research](Further Research)
 
