@@ -12,7 +12,9 @@ Conway designed the [B3/S23](B3S23) rule for GOL so that there wouldn't be explo
 
 [Seeds](Seed) that [Sprout](Sprout) allow us to add a bit more growth to support reproduction. We know that certain patterns like the [R-Pentomino](R-Pentomino) create a lot of initial growth. After a while though, the growth stops and we are left with stable patterns like [2x2 blocks](2x2 block).
 
-The insight that led to Sprout Life was that we can replace 2x2 blocks [Seeds](Seed) with R-Pentomino [Sprouts](Sprout), and more importantly, that we treat the sprout as the start of a new of a new child [Organism](Organism). Having seeds from a parent sprout into children creates the beginnings of asexual [Reproduction](Reproduction).  
+The insight that led to Sprout Life was that we can treat 2x2 blocks as [Seeds](Seed) and replace them with an R-Pentomino to have the organism [Sprouts](Sprout). More importantly, the sprout as the start of a new of a new child [Organism](Organism), giving its cells a separate identity from the parent. 
+
+Thus, asexual [Reproduction](Reproduction) takes place.
 
 ### Lifespan
 
