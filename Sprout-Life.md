@@ -1,6 +1,6 @@
 Sprout Life adds reproduction, mutation, and evolution to Conway’s Game of Life. It creates self-replicating cellular automata which are resilient to mutation and which undergo natural selection and growth to greater complexity. This opens up a new world of possibility for modelling the evolution of complex life.
 
-### Adding Organisms to Conway's Game of Life
+### Organisms
 
 Sprout Life builds on the rules of [Conway's Game of Life](GOL) (GOL). Just like in GOL we start with [Cells](Cell) on a [Board](Board). In Sprout Life, each cell belongs to a single [Organism](Organism). When all of a cell's neighbors are from the same organism we follow the [B3/S23](B3S23) rule of GOL for when a cell lives, dies, or is born. When adjacent cells from different organisms meet we get [Collisions](Collision).
 
@@ -21,3 +21,7 @@ A [Lifespan](Lifespan) is a self-destruct setting that removes all of an organis
 ### Mutation and Genome
 
 A [Genome](Genome) consisting of [Mutations](Mutation) is the final piece of the puzzle that allows organisms to evolve. Mutations cause an organism to destroy a cell in it's body that should have remained alive. This changes how the organism grows in the next step. The Genome is a collection of mutations. We implement the [Process of Mutation](Process of Mutation) by adding and removing mutations to an organism's genome during it's life. When it reproduces it passes it's genes onto its children.
+
+### Rotation and Chirality 
+
+It's important to keep track of the [Rotation and Chirality](Rotation and Chirality) for how the R-Pentomino, or potentially other sprout pattern, was facing when the organism was born. There are 8 ways to rotate a pattern, 4 rotations and 2 chiral mirror images for most patterns. The (x,y) coordinates for mutations must be rotated relative to how the sprout pattern was oriented.
