@@ -22,4 +22,4 @@ Collisions are unavoidable as organisms reproduce to fill the board. To keep thi
 
 ### Competitive Collision Mode
 
-[Competitive Collisions Mode](Competitive Collision Mode) lets bigger organisms win collisions. This finally results in open ended evolution towards bigger more complex organisms.
+[Competitive Collisions Mode](Competitive Mode) lets bigger organisms win collisions. This finally results in open ended evolution towards bigger more complex organisms.
