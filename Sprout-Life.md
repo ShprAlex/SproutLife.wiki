@@ -16,10 +16,8 @@ The insight that led to Sprout Life was that we can replace 2x2 blocks [Seeds](S
 
 ### Lifespan
 
-A [Lifespan](Lifespan) is a self-destruct setting that removes all of an organisms cells from the board once the organism hits a certain age. It turns out that giving organisms a limited lifespan is essential for them to steadily reproduce. More exciting is that we can let organisms control their own lifespan through mutation, and that doing so does not lead to runaway growth.
+A [Lifespan](Lifespan) is a self-destruct setting that removes all of an organisms cells from the board once the organism hits a certain age. It turns out that giving organisms a limited lifespan is essential for them to steadily reproduce. More exciting is that we can let organisms control their own lifespan through mutation across generations, and that doing so does not lead to runaway growth.
 
 ### Mutation and Genome
 
-[Mutation](Mutation)
-
-[Genome](Genome)
+A [Genome](Genome) consisting of [Mutations](Mutation) is the final piece of the puzzle that allows organisms to evolve. Mutations cause an organism to destroy a cell in it's body that should have remained alive. This changes how the organism grows in the next step. The Genome is a collection of mutations. We implement the [Process of Mutation](Process of Mutation) by adding and removing mutations to an organism's genome during it's life. When it reproduces it passes it's genes onto its children.
