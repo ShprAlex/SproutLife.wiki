@@ -2,7 +2,7 @@ Sprout Life adds reproduction, mutation, and evolution to Conway’s Game of Lif
 
 ### Organisms
 
-Sprout Life builds on the rules of [Conway's Game of Life](GOL) (GOL). Just like in GOL we start with [Cells](Cell) on a [Board](Board). In Sprout Life, each cell belongs to a single [Organism](Organism). When all of a cell's neighbors are from the same organism we follow the [B3/S23](B3S23) rule of GOL for when a cell lives, dies, or is born. When adjacent cells from different organisms meet we get [Collisions](Collision).
+Sprout Life builds on the rules of [Conway's Game of Life](GOL) (GOL). Just like in GOL we start with [Cells](Cell) on a [Board](Board). In Sprout Life, each cell belongs to a single [Organism](Organism). When all of a cell's neighbors are from the same organism we follow the [B3/S23](B3S23) rule of GOL for when a cell lives, dies, or is born. When adjacent cells from different organisms meet we get [Collisions](Collisions).
 
 ### Seeds that Sprout - Enabling Reproduction
 
