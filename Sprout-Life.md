@@ -26,4 +26,4 @@ A [Genome](Genome) consisting of [Mutations](Mutation) is the final piece of the
 
 ### Rotation and Chirality 
 
-It's important to keep track of the [Rotation and Chirality](Rotation and Chirality) for how the R-Pentomino, or potentially other sprout pattern, was facing when the organism was born. There are 8 ways to rotate a pattern, 4 rotations and 2 chiral mirror images for most patterns. The (x,y) coordinates for mutations must be rotated relative to how the sprout pattern was oriented.
+It's important to keep track of the [Rotation and Chirality](Rotation and Chirality) for how the R-Pentomino, or potentially other sprout pattern, was facing when the organism was born. There are 8 ways to rotate a pattern, 4 clockwise rotations and 2 chiral mirror images for most patterns. The (x,y) coordinates for mutations must be rotated relative to how the sprout pattern was oriented.
