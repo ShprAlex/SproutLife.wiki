@@ -15,8 +15,8 @@ This is a collection of resources to help you learn about the Sprout Life projec
 
 ### Implementation + Installation
 
-* [Implementation](Implementation) - Implementation details for the current Java version of Sprout Life
-* [Installation](Installation) - How to install and Run Sprout Life.
+* Implementation - Implementation details for the current Java version of Sprout Life
+* Installation - How to install and Run Sprout Life.
 
 ### Sprout Life Analysis
 What can we learn from the Sprout Life simulation? Observations about emergent behavior and potential topics for further research:
