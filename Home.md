@@ -4,14 +4,14 @@ This is a collection of resources to help you learn about the Sprout Life projec
 
 ### Sprout Life Overview
 
-* [Sprout Life Overview](Sprout Life) - a high level description of what Sprout Life is and how it works.
-* Sprout Life was created by [Alex Shapiro](Alex Shapiro)
+* [Sprout Life Overview](Sprout-Life) - a high level description of what Sprout Life is and how it works.
+* Sprout Life was created by [Alex Shapiro](Alex-Shapiro)
 
 ### Background
 
-* [Cellular Automata](Cellular Automata)
+* [Cellular Automata](Cellular-Automata)
 * [Conway's Game of Life](GOL)
-* [Evolutionary Algorithms](Evolutionary Algorithms)
+* [Evolutionary Algorithms](Evolutionary-Algorithms)
 
 ### Implementation + Installation
 
@@ -22,14 +22,14 @@ This is a collection of resources to help you learn about the Sprout Life projec
 What can we learn from the Sprout Life simulation? Observations about emergent behavior and potential topics for further research:
 
 * [Self Limiting Lifespan](lifespan)
-* [Tyranny of 3rd Children](Tyranny of 3rd Children)
-* [Small Bigger Biggest](Small Bigger Biggest)
-* [Emergent Behavior](Emergent Behavior)
-* [Further Research](Further Research)
+* [Tyranny of 3rd Children](Tyranny-of-3rd-Children)
+* [Small Bigger Biggest](Small-Bigger-Biggest)
+* [Emergent Behavior](Emergent-Behavior)
+* [Further Research](Further-Research)
 
 ### Collaboration
 
-* [Get involved](Get involved) - How you can help
+* [Get involved](Get-involved) - How you can help
 * [Roadmap](Roadmap) - Plans and ideas for future features
 
 .
