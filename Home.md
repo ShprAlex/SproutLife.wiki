@@ -10,8 +10,8 @@ This is a collection of resources to help you learn about the Sprout Life projec
 ### Background
 
 * [Cellular Automata](Cellular-Automata)
-* [Conway's Game of Life](GOL)
-* [Evolutionary Algorithms](Evolutionary-Algorithms)
+* Conway's Game of Life
+* Evolutionary Algorithms
 
 ### Implementation + Installation
 
@@ -21,16 +21,13 @@ This is a collection of resources to help you learn about the Sprout Life projec
 ### Sprout Life Analysis
 What can we learn from the Sprout Life simulation? Observations about emergent behavior and potential topics for further research:
 
-* [Self Limiting Lifespan](lifespan)
-* [Tyranny of 3rd Children](Tyranny-of-3rd-Children)
+* Self Limiting Lifespan
 * [Small Bigger Biggest](Small-Bigger-Biggest)
-* [Emergent Behavior](Emergent-Behavior)
-* [Further Research](Further-Research)
 
 ### Collaboration
 
-* [Get involved](Get-involved) - How you can help
-* [Roadmap](Roadmap) - Plans and ideas for future features
+* Get involved - How you can help
+* Roadmap - Plans and ideas for future features
 
 .
 
